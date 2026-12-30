@@ -25,7 +25,7 @@ name:        Muradov Tehmez
 location:    Nakhchivan, Azerbaijan
 roles:       Full-Stack Developer · .NET Engineer · IT Specialist
 current:     Cahan İnşaat MMC | ICT Department
-experience:  8+ years in software development & cybersecurity (since 2018)
+experience:  8+ years in software development & cybersecurity
 languages:   Azerbaijani (native), English (fluent), Turkish (fluent)
 motto:       "If it's not secure, it's not complete."
 ```
